@@ -1,0 +1,2442 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#060709" />
+  <title>العيادة الرقمية | خُطْوَة — التحليل السلوكي وديناميكيات العلاقات | خالد الشاذلي</title>
+  <meta name="description" content="تشريح نفسي وسلوكي عميق يحوّل التشتّت لقرار حاسم وخطة واضحة. نشتغل بنظام الملفات والماستر ريكورد المفصّل عبر واتساب بسرية تامة 100% وبدون كاميرا أو زوم." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_AR" />
+  <meta property="og:title" content="العيادة الرقمية | خُطْوَة — خالد الشاذلي" />
+  <meta property="og:description" content="تشريح نفسي وسلوكي عميق بنظام الملفات والماستر ريكورد عبر واتساب — سرية تامة 100% بدون كاميرا أو زوم." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23060709'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%23D8B665' stroke-opacity='0.45' stroke-width='1.5'/%3E%3Cpath d='M20 40 L32 22 L44 40' fill='none' stroke='%23E8CE88' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='16' r='2.8' fill='%23D8B665'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: IBM Plex Sans Arabic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+
+  <style>
+    :root {
+      --bg-obsidian: #060709;
+      --bg-elevated: #0E1015;
+      --bg-elevated-glass: rgba(14, 16, 21, 0.78);
+      --bg-input: #090B0F;
+      --border-subtle: rgba(255, 255, 255, 0.07);
+      --border-hover: rgba(255, 255, 255, 0.14);
+      --border-gold: rgba(216, 182, 101, 0.45);
+      --border-gold-soft: rgba(216, 182, 101, 0.22);
+      --gold-start: #D8B665;
+      --gold-end: #E8CE88;
+      --gold-deep: #C49E48;
+      --gold-glow: rgba(216, 182, 101, 0.14);
+      --text-ivory: #F7F5F0;
+      --text-sand: #A8A39A;
+      --text-muted: #757068;
+      --text-on-gold: #07080B;
+      --danger: #E57373;
+      --success: #D8B665;
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --radius-pill: 999px;
+      --container-max: 1120px;
+      --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-obsidian);
+      color: var(--text-ivory);
+      font-family: 'IBM Plex Sans Arabic', -apple-system, BlinkMacSystemFont, 'Segoe UI', Tahoma, sans-serif;
+      -webkit-text-size-adjust: 100%;
+      overflow-x: clip;
+    }
+
+    body {
+      background-color: var(--bg-obsidian);
+      color: var(--text-ivory);
+      line-height: 1.75;
+      font-weight: 400;
+      min-height: 100vh;
+      min-height: 100svh;
+      position: relative;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* Ambient Hero Champagne-Gold Radial Glow */
+    .ambient-glow {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 760px;
+      background:
+        radial-gradient(ellipse 80% 48% at 50% -6%, rgba(216, 182, 101, 0.145) 0%, rgba(216, 182, 101, 0.04) 48%, transparent 78%),
+        radial-gradient(circle at 20% 18%, rgba(232, 206, 136, 0.04) 0%, transparent 45%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Subtle Film-Grain Texture Overlay */
+    .film-grain {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+      background-size: 180px 180px;
+    }
+
+    main, header, footer {
+      position: relative;
+      z-index: 2;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-inline: auto;
+      padding-inline: 20px;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        padding-inline: 32px;
+      }
+    }
+
+    /* Editorial Hairline Divider */
+    .hairline-divider {
+      width: 100%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent 0%, rgba(216, 182, 101, 0.24) 50%, transparent 100%);
+    }
+
+    /* Icons styling */
+    .icon-wrap {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .icon-wrap svg {
+      width: 20px;
+      height: 20px;
+      stroke-width: 1.65;
+    }
+
+    /* ==========================================================================
+       1. Sticky Glass Navbar
+       ========================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(6, 7, 9, 0.76);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-subtle);
+      transition: background 0.3s var(--ease-luxury), border-color 0.3s var(--ease-luxury);
+    }
+
+    .site-header.is-scrolled {
+      background: rgba(6, 7, 9, 0.9);
+      border-bottom-color: rgba(216, 182, 101, 0.18);
+    }
+
+    .navbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+      gap: 12px;
+    }
+
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      min-width: 0;
+    }
+
+    .brand-monogram {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: linear-gradient(145deg, rgba(216, 182, 101, 0.16), rgba(14, 16, 21, 0.95));
+      border: 1px solid var(--border-gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold-end);
+      font-weight: 700;
+      font-size: 1.05rem;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .brand-title {
+      font-size: 1.22rem;
+      font-weight: 700;
+      color: var(--text-ivory);
+    }
+
+    .brand-subtitle {
+      font-size: 0.73rem;
+      font-weight: 500;
+      color: var(--gold-start);
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-links a {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text-sand);
+      transition: color 0.25s ease;
+      position: relative;
+      padding-block: 6px;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      width: 0;
+      height: 1px;
+      background: linear-gradient(90deg, var(--gold-start), var(--gold-end));
+      transition: width 0.3s var(--ease-luxury);
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: var(--text-ivory);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    @media (min-width: 880px) {
+      .nav-links {
+        display: flex;
+      }
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border-radius: var(--radius-pill);
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.25s var(--ease-luxury), box-shadow 0.25s var(--ease-luxury), border-color 0.25s ease, background 0.25s ease;
+      text-align: center;
+      white-space: nowrap;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .btn:active {
+      transform: scale(0.985);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-start) 0%, var(--gold-end) 55%, #CFA853 100%);
+      color: var(--text-on-gold);
+      box-shadow: 0 6px 24px rgba(216, 182, 101, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 10px 30px rgba(216, 182, 101, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+    }
+
+    .btn-ghost {
+      background: rgba(14, 16, 21, 0.72);
+      color: var(--text-ivory);
+      border-color: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--border-gold);
+      background: rgba(216, 182, 101, 0.08);
+    }
+
+    .btn-outline-gold {
+      background: rgba(216, 182, 101, 0.06);
+      color: var(--gold-end);
+      border-color: rgba(216, 182, 101, 0.32);
+    }
+
+    .btn-outline-gold:hover {
+      background: rgba(216, 182, 101, 0.14);
+      border-color: var(--gold-start);
+      color: var(--text-ivory);
+    }
+
+    .btn-nav {
+      padding: 9px 18px;
+      font-size: 0.86rem;
+      min-height: 40px;
+    }
+
+    @media (min-width: 640px) {
+      .btn-nav {
+        padding: 10px 22px;
+        font-size: 0.9rem;
+        min-height: 42px;
+      }
+    }
+
+    /* ==========================================================================
+       2. Cinematic Hero Section
+       ========================================================================== */
+    .hero-section {
+      padding-top: 44px;
+      padding-bottom: 44px;
+      text-align: center;
+    }
+
+    @media (min-width: 768px) {
+      .hero-section {
+        padding-top: 78px;
+        padding-bottom: 92px;
+      }
+    }
+
+    .hero-inner {
+      max-width: 820px;
+      margin-inline: auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 7px 16px;
+      border-radius: var(--radius-pill);
+      background: rgba(14, 16, 21, 0.85);
+      border: 1px solid var(--border-gold-soft);
+      color: var(--gold-end);
+      font-size: 0.8rem;
+      font-weight: 500;
+      line-height: 1.5;
+      margin-bottom: 24px;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    }
+
+    @media (min-width: 640px) {
+      .hero-badge {
+        font-size: 0.86rem;
+        padding: 8px 20px;
+        margin-bottom: 28px;
+      }
+    }
+
+    .hero-title {
+      font-size: clamp(1.78rem, 5.2vw, 3.15rem);
+      font-weight: 700;
+      line-height: 1.36;
+      color: var(--text-ivory);
+      margin-bottom: 20px;
+      max-width: 760px;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(0.98rem, 2.3vw, 1.16rem);
+      color: var(--text-sand);
+      line-height: 1.82;
+      max-width: 660px;
+      margin-bottom: 34px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      max-width: 440px;
+      gap: 12px;
+      margin-bottom: 42px;
+    }
+
+    .hero-actions .btn {
+      width: 100%;
+      min-height: 52px;
+      font-size: 1rem;
+      padding-inline: 26px;
+    }
+
+    @media (min-width: 560px) {
+      .hero-actions {
+        flex-direction: row;
+        justify-content: center;
+        max-width: none;
+        width: auto;
+        gap: 14px;
+      }
+      .hero-actions .btn {
+        width: auto;
+        min-width: 196px;
+      }
+    }
+
+    /* Trust Metrics Bar */
+    .trust-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+    }
+
+    .trust-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-elevated-glass);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border-subtle);
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--text-ivory);
+    }
+
+    .trust-pill .icon-wrap {
+      color: var(--gold-start);
+    }
+
+    .trust-pill .icon-wrap svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    /* ==========================================================================
+       Shared Section Headers & Glass Cards
+       ========================================================================== */
+    .section {
+      padding-block: 44px;
+    }
+
+    @media (min-width: 768px) {
+      .section {
+        padding-block: 92px;
+      }
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto 32px;
+    }
+
+    @media (min-width: 768px) {
+      .section-header {
+        margin-bottom: 54px;
+      }
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--gold-start);
+      padding-bottom: 6px;
+      margin-bottom: 10px;
+      border-bottom: 1px solid rgba(216, 182, 101, 0.28);
+    }
+
+    .section-title {
+      font-size: clamp(1.48rem, 3.6vw, 2.2rem);
+      font-weight: 700;
+      line-height: 1.38;
+      color: var(--text-ivory);
+    }
+
+    .section-desc {
+      margin-top: 12px;
+      font-size: 0.98rem;
+      color: var(--text-sand);
+      line-height: 1.75;
+    }
+
+    .glass-card {
+      background: var(--bg-elevated-glass);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+      transition: border-color 0.35s var(--ease-luxury), transform 0.35s var(--ease-luxury);
+    }
+
+    /* ==========================================================================
+       3. Bento Grid — Why Async Files & Master Record?
+       ========================================================================== */
+    .bento-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    @media (min-width: 860px) {
+      .bento-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+      }
+    }
+
+    .bento-card {
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+    }
+
+    @media (min-width: 768px) {
+      .bento-card {
+        padding: 34px 30px;
+      }
+    }
+
+    .bento-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      left: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(216, 182, 101, 0.28), transparent);
+      opacity: 0;
+      transition: opacity 0.35s ease;
+    }
+
+    .bento-card:hover {
+      border-color: rgba(216, 182, 101, 0.26);
+      transform: translateY(-3px);
+    }
+
+    .bento-card:hover::before {
+      opacity: 1;
+    }
+
+    .bento-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 22px;
+    }
+
+    .card-icon-box {
+      width: 46px;
+      height: 46px;
+      border-radius: 13px;
+      background: rgba(216, 182, 101, 0.08);
+      border: 1px solid rgba(216, 182, 101, 0.24);
+      color: var(--gold-end);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .bento-index {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .bento-title {
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: var(--text-ivory);
+      margin-bottom: 10px;
+      line-height: 1.45;
+    }
+
+    .bento-copy {
+      font-size: 0.95rem;
+      color: var(--text-sand);
+      line-height: 1.78;
+    }
+
+    /* Subtle editorial audio dossier bar inside Card 3 */
+    .audio-dossier-bar {
+      margin-top: 22px;
+      padding: 10px 14px;
+      border-radius: 11px;
+      background: rgba(6, 7, 9, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .waveform-bars {
+      display: flex;
+      align-items: center;
+      gap: 3px;
+      height: 16px;
+    }
+
+    .waveform-bars span {
+      display: block;
+      width: 2px;
+      border-radius: 2px;
+      background: linear-gradient(180deg, var(--gold-end), rgba(216, 182, 101, 0.3));
+    }
+
+    .audio-dossier-label {
+      font-size: 0.75rem;
+      color: var(--gold-start);
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* ==========================================================================
+       4. How It Works — 3-Step Clean Timeline
+       ========================================================================== */
+    .timeline-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      position: relative;
+    }
+
+    @media (min-width: 860px) {
+      .timeline-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+    }
+
+    .step-card {
+      padding: 28px 24px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    @media (min-width: 768px) {
+      .step-card {
+        padding: 32px 28px;
+      }
+    }
+
+    .step-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .step-number {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: linear-gradient(145deg, rgba(216, 182, 101, 0.16), rgba(14, 16, 21, 0.9));
+      border: 1px solid var(--border-gold);
+      color: var(--gold-end);
+      font-size: 0.92rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    .step-line {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(270deg, rgba(216, 182, 101, 0.35), transparent);
+    }
+
+    .step-title {
+      font-size: 1.14rem;
+      font-weight: 700;
+      color: var(--text-ivory);
+      line-height: 1.45;
+    }
+
+    .step-copy {
+      font-size: 0.94rem;
+      color: var(--text-sand);
+      line-height: 1.78;
+    }
+
+    /* ==========================================================================
+       5. Interactive Pricing Section with Smooth Currency Toggle
+       ========================================================================== */
+    .currency-switcher-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+
+    .currency-toggle {
+      display: inline-grid;
+      grid-template-columns: 1fr 1fr;
+      padding: 5px;
+      border-radius: var(--radius-pill);
+      background: #0A0C10;
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      width: 100%;
+      max-width: 390px;
+      position: relative;
+      box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.5);
+    }
+
+    .currency-btn {
+      position: relative;
+      z-index: 2;
+      background: transparent;
+      border: none;
+      padding: 11px 16px;
+      min-height: 46px;
+      border-radius: var(--radius-pill);
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-sand);
+      cursor: pointer;
+      transition: color 0.28s ease, background 0.28s var(--ease-luxury), box-shadow 0.28s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .currency-btn.is-active {
+      background: linear-gradient(135deg, var(--gold-start) 0%, var(--gold-end) 100%);
+      color: var(--text-on-gold);
+      box-shadow: 0 4px 16px rgba(216, 182, 101, 0.22);
+    }
+
+    .payment-methods-note {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 8px 18px;
+      border-radius: var(--radius-pill);
+      background: rgba(14, 16, 21, 0.7);
+      border: 1px solid var(--border-subtle);
+      font-size: 0.83rem;
+      color: var(--text-sand);
+      text-align: center;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+    }
+
+    .payment-methods-note strong {
+      color: var(--gold-end);
+      font-weight: 600;
+    }
+
+    .is-fading {
+      opacity: 0;
+      transform: translateY(4px);
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+      align-items: stretch;
+    }
+
+    @media (min-width: 920px) {
+      .pricing-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+      }
+    }
+
+    .pricing-card {
+      padding: 30px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    @media (min-width: 768px) {
+      .pricing-card {
+        padding: 36px 28px;
+      }
+    }
+
+    .pricing-card.is-featured {
+      border-color: var(--border-gold);
+      background: linear-gradient(180deg, rgba(216, 182, 101, 0.07) 0%, rgba(14, 16, 21, 0.92) 38%);
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(216, 182, 101, 0.14), inset 0 1px 0 rgba(232, 206, 136, 0.25);
+    }
+
+    @media (min-width: 920px) {
+      .pricing-card.is-featured {
+        transform: translateY(-8px);
+      }
+    }
+
+    .featured-badge {
+      position: absolute;
+      top: -13px;
+      right: 24px;
+      padding: 4px 14px;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(135deg, var(--gold-start), var(--gold-end));
+      color: var(--text-on-gold);
+      font-size: 0.77rem;
+      font-weight: 700;
+      box-shadow: 0 4px 14px rgba(216, 182, 101, 0.25);
+    }
+
+    .pkg-tier-label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--gold-start);
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .pkg-name {
+      font-size: 1.24rem;
+      font-weight: 700;
+      color: var(--text-ivory);
+      line-height: 1.4;
+      margin-bottom: 18px;
+    }
+
+    .pkg-price-box {
+      padding-bottom: 20px;
+      margin-bottom: 22px;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+    }
+
+    .pkg-price {
+      font-size: 2.15rem;
+      font-weight: 700;
+      color: var(--text-ivory);
+      line-height: 1.15;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .pricing-card.is-featured .pkg-price {
+      color: var(--gold-end);
+    }
+
+    .pkg-features {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      margin-bottom: 28px;
+    }
+
+    .pkg-features li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.93rem;
+      color: var(--text-sand);
+      line-height: 1.7;
+    }
+
+    .pkg-features li .icon-wrap {
+      color: var(--gold-start);
+      margin-top: 5px;
+    }
+
+    .pkg-features li .icon-wrap svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    .pkg-features li.is-note {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      padding-top: 4px;
+    }
+
+    .pkg-cta {
+      width: 100%;
+      min-height: 50px;
+      font-size: 0.95rem;
+    }
+
+    /* ==========================================================================
+       Compact Clinical Transparency Note (Below Booking Form)
+       ========================================================================== */
+    .transparency-note {
+      margin-top: 16px;
+      padding: 14px 18px;
+      border-radius: var(--radius-md);
+      background: rgba(14, 16, 21, 0.66);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(216, 182, 101, 0.24);
+      border-right: 2.5px solid var(--gold-start);
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+    }
+
+    .transparency-note .icon-wrap {
+      color: var(--gold-start);
+      margin-top: 3px;
+    }
+
+    .transparency-note .icon-wrap svg {
+      width: 17px;
+      height: 17px;
+    }
+
+    .transparency-text {
+      font-size: 0.85rem;
+      color: var(--text-sand);
+      line-height: 1.75;
+    }
+
+    .transparency-text strong {
+      color: var(--text-ivory);
+      font-weight: 600;
+    }
+
+    /* ==========================================================================
+       7. Interactive FAQ Accordion
+       ========================================================================== */
+    .faq-list {
+      max-width: 820px;
+      margin-inline: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      border-radius: var(--radius-md);
+      background: var(--bg-elevated-glass);
+      border: 1px solid var(--border-subtle);
+      overflow: hidden;
+      transition: border-color 0.3s ease, background 0.3s ease;
+    }
+
+    .faq-item.is-open {
+      border-color: rgba(216, 182, 101, 0.38);
+      background: rgba(14, 16, 21, 0.95);
+    }
+
+    .faq-trigger {
+      width: 100%;
+      background: transparent;
+      border: none;
+      padding: 20px 22px;
+      min-height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: right;
+      color: var(--text-ivory);
+      font-size: 1rem;
+      font-weight: 600;
+      line-height: 1.55;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .faq-chevron {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      color: var(--gold-start);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform 0.32s var(--ease-luxury), background 0.25s ease, border-color 0.25s ease;
+    }
+
+    .faq-item.is-open .faq-chevron {
+      transform: rotate(180deg);
+      background: rgba(216, 182, 101, 0.14);
+      border-color: var(--border-gold);
+    }
+
+    .faq-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.34s var(--ease-luxury);
+    }
+
+    .faq-item.is-open .faq-panel {
+      grid-template-rows: 1fr;
+    }
+
+    .faq-panel-inner {
+      overflow: hidden;
+    }
+
+    .faq-answer {
+      padding: 0 22px 22px;
+      font-size: 0.94rem;
+      color: var(--text-sand);
+      line-height: 1.82;
+      border-top: 1px solid rgba(255, 255, 255, 0.04);
+      padding-top: 14px;
+    }
+
+    /* ==========================================================================
+       8. High-Converting Booking Form
+       ========================================================================== */
+    .booking-wrap {
+      max-width: 680px;
+      margin-inline: auto;
+    }
+
+    .booking-card {
+      padding: 30px 22px;
+      border-color: rgba(216, 182, 101, 0.28);
+    }
+
+    @media (min-width: 640px) {
+      .booking-card {
+        padding: 42px 40px;
+      }
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    @media (min-width: 600px) {
+      .form-grid-2 {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 16px;
+      }
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      min-width: 0;
+    }
+
+    .field-label {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-ivory);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .field-optional {
+      font-size: 0.78rem;
+      font-weight: 400;
+      color: var(--text-muted);
+    }
+
+    .pkg-selected-pill {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--gold-end);
+      background: rgba(216, 182, 101, 0.14);
+      border: 1px solid rgba(216, 182, 101, 0.35);
+      padding: 2px 10px;
+      border-radius: var(--radius-pill);
+      opacity: 0;
+      transform: translateY(2px);
+      transition: opacity 0.25s ease, transform 0.25s ease;
+      pointer-events: none;
+    }
+
+    .pkg-selected-pill.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* 16px font-size prevents iOS Safari / TikTok / IG WebView auto-zoom on focus */
+    .form-control {
+      width: 100%;
+      min-height: 50px;
+      padding: 12px 16px;
+      font-size: 1rem;
+      color: var(--text-ivory);
+      background-color: var(--bg-input);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: var(--radius-sm);
+      outline: none;
+      transition: border-color 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease;
+    }
+
+    .form-control::placeholder {
+      color: var(--text-muted);
+    }
+
+    .form-control:focus {
+      border-color: var(--gold-start);
+      box-shadow: 0 0 0 3px rgba(216, 182, 101, 0.16);
+      background-color: #0C0F14;
+    }
+
+    .form-control.is-highlighted {
+      border-color: var(--gold-end);
+      box-shadow: 0 0 0 3px rgba(216, 182, 101, 0.28);
+    }
+
+    .form-control.is-invalid {
+      border-color: var(--danger);
+      box-shadow: 0 0 0 3px rgba(229, 115, 115, 0.14);
+    }
+
+    /* RTL Select custom arrow on the left */
+    select.form-control {
+      appearance: none;
+      -webkit-appearance: none;
+      padding-left: 42px;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%23D8B665' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: left 14px center;
+      background-size: 18px;
+      cursor: pointer;
+    }
+
+    select.form-control option {
+      background-color: #0E1015;
+      color: var(--text-ivory);
+    }
+
+    /* WhatsApp Tel field: LTR digits so +country_code stays natural, aligned right */
+    input[type="tel"].form-control {
+      direction: ltr;
+      text-align: right;
+    }
+
+    textarea.form-control {
+      min-height: 104px;
+      resize: vertical;
+      line-height: 1.7;
+    }
+
+    .field-helper {
+      font-size: 0.8rem;
+      color: var(--text-sand);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .field-helper .icon-wrap {
+      color: var(--gold-start);
+    }
+
+    .field-helper .icon-wrap svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    .field-error {
+      font-size: 0.82rem;
+      color: var(--danger);
+      font-weight: 500;
+      display: none;
+    }
+
+    .field-error.is-visible {
+      display: block;
+    }
+
+    .submit-btn {
+      width: 100%;
+      min-height: 54px;
+      font-size: 1.03rem;
+      margin-top: 6px;
+    }
+
+    .submit-btn[disabled] {
+      opacity: 0.72;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .spinner {
+      width: 18px;
+      height: 18px;
+      border: 2px solid rgba(7, 8, 11, 0.25);
+      border-top-color: var(--text-on-gold);
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+      display: none;
+    }
+
+    .is-loading .spinner {
+      display: inline-block;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    .privacy-micro {
+      margin-top: 14px;
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .form-alert {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      background: rgba(229, 115, 115, 0.08);
+      border: 1px solid rgba(229, 115, 115, 0.35);
+      color: #F2B8B5;
+      font-size: 0.88rem;
+      line-height: 1.7;
+      display: none;
+    }
+
+    .form-alert.is-visible {
+      display: block;
+    }
+
+    /* Confirmation Card (Success State) */
+    .confirmation-card {
+      display: none;
+      text-align: center;
+      padding: 12px 6px;
+      animation: fadeUp 0.45s var(--ease-luxury) forwards;
+    }
+
+    .confirmation-card.is-visible {
+      display: block;
+    }
+
+    .confirm-emblem {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(216, 182, 101, 0.2) 0%, rgba(14, 16, 21, 0.9) 75%);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-end);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 30px rgba(216, 182, 101, 0.16);
+    }
+
+    .confirm-emblem svg {
+      width: 28px;
+      height: 28px;
+    }
+
+    .confirm-title {
+      font-size: 1.32rem;
+      font-weight: 700;
+      color: var(--text-ivory);
+      line-height: 1.5;
+      margin-bottom: 12px;
+    }
+
+    .confirm-sub {
+      font-size: 0.93rem;
+      color: var(--text-sand);
+      line-height: 1.75;
+      max-width: 480px;
+      margin: 0 auto 26px;
+    }
+
+    .confirm-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: 380px;
+      margin-inline: auto;
+    }
+
+    .confirm-actions .btn {
+      width: 100%;
+      min-height: 50px;
+      font-size: 0.95rem;
+    }
+
+    .copy-feedback {
+      margin-top: 12px;
+      font-size: 0.83rem;
+      color: var(--gold-end);
+      min-height: 22px;
+      font-weight: 500;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ==========================================================================
+       9. Minimal Luxury Footer & Floating WhatsApp Button
+       ========================================================================== */
+    .site-footer {
+      border-top: 1px solid var(--border-subtle);
+      padding-top: 32px;
+      padding-bottom: calc(92px + env(safe-area-inset-bottom, 0px));
+      text-align: center;
+    }
+
+    @media (min-width: 768px) {
+      .site-footer {
+        padding-block: 38px;
+      }
+    }
+
+    .footer-copy {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      line-height: 1.8;
+    }
+
+    /* Floating WhatsApp Quick-Contact Button (Bottom-Left for RTL) */
+    .floating-wa {
+      position: fixed;
+      left: 18px;
+      bottom: max(18px, env(safe-area-inset-bottom, 18px));
+      z-index: 95;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      height: 50px;
+      padding-inline: 16px;
+      border-radius: var(--radius-pill);
+      background: rgba(14, 16, 21, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border-gold);
+      color: var(--text-ivory);
+      font-size: 0.85rem;
+      font-weight: 600;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(216, 182, 101, 0.08);
+      transition: transform 0.25s var(--ease-luxury), border-color 0.25s ease, background 0.25s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .floating-wa:hover {
+      transform: translateY(-2px);
+      background: rgba(20, 23, 30, 0.98);
+      border-color: var(--gold-end);
+    }
+
+    .floating-wa .wa-icon {
+      color: var(--gold-end);
+      display: inline-flex;
+    }
+
+    .floating-wa .wa-icon svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    /* ==========================================================================
+       60fps Scroll Reveal Animations (IntersectionObserver)
+       ========================================================================== */
+    .reveal {
+      opacity: 0;
+      transform: translate3d(0, 20px, 0);
+      transition: opacity 0.65s var(--ease-luxury), transform 0.65s var(--ease-luxury);
+      will-change: opacity, transform;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    .reveal-delay-1 { transition-delay: 0.08s; }
+    .reveal-delay-2 { transition-delay: 0.16s; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- 1. Sticky Glass Navbar -->
+  <header class="site-header" id="site-header">
+    <div class="container navbar-inner">
+      <a href="#top" class="brand-mark" aria-label="خُطْوَة — العيادة الرقمية">
+        <span class="brand-monogram" aria-hidden="true">خ</span>
+        <span class="brand-text">
+          <span class="brand-title">خُطْوَة</span>
+          <span class="brand-subtitle">العيادة الرقمية</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="التنقل الرئيسي">
+        <a href="#clinic-system">نظام العيادة</a>
+        <a href="#how-it-works">كيف نعمل</a>
+        <a href="#packages">الباقات</a>
+        <a href="#faq">الأسئلة الشائعة</a>
+      </nav>
+
+      <a href="#booking" class="btn btn-gold btn-nav" id="nav-cta-btn">افتح ملفك الآن</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 2. Cinematic Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-inner">
+        <div class="hero-badge reveal is-visible">
+          <span>سرية تامة <bdi dir="ltr">100%</bdi></span>
+          <span aria-hidden="true">•</span>
+          <span>أونلاين بالكامل</span>
+          <span aria-hidden="true">•</span>
+          <span>بدون كاميرا أو زوم</span>
+        </div>
+
+        <h1 class="hero-title reveal is-visible">
+          تشريح نفسي وسلوكي عميق.. يحوّل التشتّت لقرار حاسم وخطة واضحة
+        </h1>
+
+        <p class="hero-subtitle reveal is-visible">
+          نشتغل بنظام الملفات والماستر ريكورد المفصّل عبر واتساب — بدون استعجال مكالمة 45 دقيقة، وبدون إحراج الكاميرا، عشان تحكي براحتك ونفكك موقفك بالورقة والقلم.
+        </p>
+
+        <div class="hero-actions reveal is-visible">
+          <a href="#booking" class="btn btn-gold" id="hero-primary-cta">
+            <span>افتح ملفك الآن</span>
+            <span class="icon-wrap"><i data-lucide="arrow-down-left"></i></span>
+          </a>
+          <a href="#how-it-works" class="btn btn-ghost" id="hero-secondary-cta">
+            <span>كيف يعمل النظام؟</span>
+          </a>
+        </div>
+
+        <div class="trust-bar reveal is-visible" aria-label="مؤشرات الثقة">
+          <div class="trust-pill">
+            <span class="icon-wrap"><i data-lucide="file-check-2"></i></span>
+            <span><bdi dir="ltr">+100</bdi> حالة تم تحليلها</span>
+          </div>
+          <div class="trust-pill">
+            <span class="icon-wrap"><i data-lucide="clock-3"></i></span>
+            <span>رد مفصّل خلال <bdi dir="ltr">48–72</bdi> ساعة</span>
+          </div>
+          <div class="trust-pill">
+            <span class="icon-wrap"><i data-lucide="globe"></i></span>
+            <span>متاح داخل مصر ودولياً</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container"><div class="hairline-divider"></div></div>
+
+    <!-- 3. Why Async Files & Master Record? (Bento Grid — 3 Luxury Cards) -->
+    <section class="section" id="clinic-system">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">نظام العيادة</span>
+          <h2 class="section-title">لماذا نظام الملفات والماستر ريكورد؟</h2>
+        </div>
+
+        <div class="bento-grid">
+          <article class="glass-card bento-card reveal">
+            <div>
+              <div class="bento-top">
+                <div class="card-icon-box">
+                  <span class="icon-wrap"><i data-lucide="shield-check"></i></span>
+                </div>
+                <span class="bento-index">01 / PRIVACY</span>
+              </div>
+              <h3 class="bento-title">خصوصية تامة بلا إحراج</h3>
+              <p class="bento-copy">
+                لا كاميرا ولا مكالمات زوم. تحكي تفاصيلك بالصوت أو بالكتابة في الوقت والمكان اللي يريحك.
+              </p>
+            </div>
+          </article>
+
+          <article class="glass-card bento-card reveal reveal-delay-1">
+            <div>
+              <div class="bento-top">
+                <div class="card-icon-box">
+                  <span class="icon-wrap"><i data-lucide="scan-search"></i></span>
+                </div>
+                <span class="bento-index">02 / PRECISION</span>
+              </div>
+              <h3 class="bento-title">تحليل جراحي بالورقة والقلم</h3>
+              <p class="bento-copy">
+                بدل الارتجال تحت ضغط وقت المكالمة، بسمع كل تفصيلة وأقرأ السكرينات بهدوء عشان أربط الخيوط المخفية.
+              </p>
+            </div>
+          </article>
+
+          <article class="glass-card bento-card reveal reveal-delay-2">
+            <div>
+              <div class="bento-top">
+                <div class="card-icon-box">
+                  <span class="icon-wrap"><i data-lucide="headphones"></i></span>
+                </div>
+                <span class="bento-index">03 / REFERENCE</span>
+              </div>
+              <h3 class="bento-title">مرجع صوتي يفضل معاك</h3>
+              <p class="bento-copy">
+                بيوصلك "ماستر ريكورد" شامل ومرتب تقدر ترجعله وتسمعه في أي وقت تحس فيه بضعف أو تشتّت.
+              </p>
+            </div>
+            <div class="audio-dossier-bar" aria-hidden="true">
+              <div class="waveform-bars">
+                <span style="height:6px"></span>
+                <span style="height:12px"></span>
+                <span style="height:16px"></span>
+                <span style="height:9px"></span>
+                <span style="height:14px"></span>
+                <span style="height:7px"></span>
+                <span style="height:15px"></span>
+                <span style="height:11px"></span>
+                <span style="height:16px"></span>
+                <span style="height:8px"></span>
+                <span style="height:13px"></span>
+                <span style="height:6px"></span>
+              </div>
+              <span class="audio-dossier-label">MASTER RECORD • AUDIO DOSSIER</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="container"><div class="hairline-divider"></div></div>
+
+    <!-- 4. How It Works (3-Step Clean Timeline) -->
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">كيف نعمل</span>
+          <h2 class="section-title">رحلة فتح الملف من البداية للقرار</h2>
+        </div>
+
+        <div class="timeline-grid">
+          <div class="glass-card step-card reveal">
+            <div class="step-header">
+              <span class="step-number">01</span>
+              <span class="step-line" aria-hidden="true"></span>
+            </div>
+            <h3 class="step-title">اختر باقتك وأرسل بياناتك</h3>
+            <p class="step-copy">
+              اختار الباقة المناسبة وسجّل بياناتك المبدئية في النموذج بالأسفل خلال دقيقة.
+            </p>
+          </div>
+
+          <div class="glass-card step-card reveal reveal-delay-1">
+            <div class="step-header">
+              <span class="step-number">02</span>
+              <span class="step-line" aria-hidden="true"></span>
+            </div>
+            <h3 class="step-title">بروتوكول فتح الفايل</h3>
+            <p class="step-copy">
+              بنتواصل على واتساب العيادة وببعتلك 3 أسئلة موجهة تنظم بيهم تفاصيلك (ريكوردات حتى 15 دقيقة أو كتابة).
+            </p>
+          </div>
+
+          <div class="glass-card step-card reveal reveal-delay-2">
+            <div class="step-header">
+              <span class="step-number">03</span>
+              <span class="step-line" aria-hidden="true"></span>
+            </div>
+            <h3 class="step-title">الماستر ريكورد والخطة</h3>
+            <p class="step-copy">
+              خلال 48 إلى 72 ساعة بيوصلك التحليل الكامل والقرار العملي خطوة بخطوة.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container"><div class="hairline-divider"></div></div>
+
+    <!-- 5. Interactive Pricing Section with Smooth Currency Toggle -->
+    <section class="section" id="packages">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">الباقات والاستثمار</span>
+          <h2 class="section-title">اختر مستوى التدخّل المناسب لموقفك</h2>
+        </div>
+
+        <div class="currency-switcher-wrap reveal">
+          <div class="currency-toggle" role="tablist" aria-label="اختيار العملة حسب مكان الإقامة">
+            <button
+              type="button"
+              role="tab"
+              id="toggle-egp"
+              class="currency-btn is-active"
+              aria-selected="true"
+              data-currency="egp"
+            >
+              داخل مصر (ج.م)
+            </button>
+            <button
+              type="button"
+              role="tab"
+              id="toggle-usd"
+              class="currency-btn"
+              aria-selected="false"
+              data-currency="usd"
+            >
+              خارج مصر / دولي (USD)
+            </button>
+          </div>
+
+          <div class="payment-methods-note" id="payment-methods-banner">
+            <strong>طرق الدفع داخل مصر:</strong>
+            <span>إنستاباي (InstaPay) • فودافون كاش</span>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Package 1 -->
+          <article class="glass-card pricing-card reveal">
+            <div>
+              <span class="pkg-tier-label">الباقة الأولى</span>
+              <h3 class="pkg-name">جلسة التقييم السريع والحاسم</h3>
+              <div class="pkg-price-box" data-price-box>
+                <span class="pkg-price" data-egp="600 ج.م" data-usd="$40">600 ج.م</span>
+              </div>
+              <ul class="pkg-features">
+                <li>
+                  <span class="icon-wrap"><i data-lucide="check"></i></span>
+                  <span>تشخيص دقيق للموقف والنمط النفسي</span>
+                </li>
+                <li>
+                  <span class="icon-wrap"><i data-lucide="check"></i></span>
+                  <span>تفكيك سلوك الطرف الآخر والأسباب الحقيقية</span>
+                </li>
+                <li>
+                  <span class="icon-wrap"><i data-lucide="check"></i></span>
+                  <span>ماستر ريكورد شامل بالقرار والخطوة الجاية</span>
+                </li>
+                <li class="is-note">
+                  <span class="icon-wrap"><i data-lucide="arrow-up-right"></i></span>
+                  <span>(بدون ملف PDF أو متابعة، مع إمكانية الترقية بفرق السعر خلال 7 أيام)</span>
+                </li>
+              </ul>
+            </div>
+            <button
+              type="button"
+              class="btn btn-outline-gold pkg-cta"
+              id="select-pkg-1"
+              data-select-package="جلسة التقييم السريع والحاسم"
+            >
+              اختر جلسة التقييم
+            </button>
+          </article>
+
+          <!-- Package 2 (Featured) -->
+          <article class="glass-card pricing-card is-featured reveal reveal-delay-1">
+            <span class="featured-badge">الأكثر اختياراً</span>
+            <div>
+              <span class="pkg-tier-label">الباقة المتكاملة</span>
+              <h3 class="pkg-name">بروتوكول خُطْوَة الشامل</h3>
+              <div class="pkg-price-box" data-price-box>
+                <span class="pkg-price" data-egp="2,000 ج.م" data-usd="$100">2,000 ج.م</span>
+              </div>
+              <ul class="pkg-features">
+                <li>
+                  <span class="icon-wrap"><i data-lucide="check"></i></span>
+                  <span>تفكيك كامل للموقف وجذور التعلق</span>
+                </li>
+                <li>
+                  <span class="icon-wrap"><i data-lucide="check"></i></span>
+                  <span>استراتيجية تعامل عملية بالورقة والقلم</span>
+                </li>
+                <li>
+                  <span class="icon-wrap"><i data-lucide="check"></i></span>
+                  <span>ملف PDF مكتوب ومفصّل خاص بحالتك</span>
+                </li>
+                <li>
+                  <span class="icon-wrap"><i data-lucide="check"></i></span>
+                  <span>متابعة أسبوعية صوتية لمدة شهر كامل لتثبيت القرار</span>
+                </li>
+              </ul>
+            </div>
+            <button
+              type="button"
+              class="btn btn-gold pkg-cta"
+              id="select-pkg-2"
+              data-select-package="بروتوكول خُطْوَة الشامل"
+            >
+              اختر البروتوكول الشامل
+            </button>
+          </article>
+
+          <!-- Package 3 -->
+          <article class="glass-card pricing-card reveal reveal-delay-2">
+            <div>
+              <span class="pkg-tier-label">الرعاية المكثفة</span>
+              <h3 class="pkg-name">إعادة الهيكلة السلوكية VIP</h3>
+              <div class="pkg-price-box" data-price-box>
+                <span class="pkg-price" data-egp="6,000 ج.م" data-usd="$250">6,000 ج.م</span>
+              </div>
+              <ul class="pkg-features">
+                <li>
+                  <span class="icon-wrap"><i data-lucide="check"></i></span>
+                  <span>4 جلسات تحليل وتوجيه شاملة</span>
+                </li>
+                <li>
+                  <span class="icon-wrap"><i data-lucide="check"></i></span>
+                  <span>خطة تعافي وإعادة بناء متكاملة</span>
+                </li>
+                <li>
+                  <span class="icon-wrap"><i data-lucide="check"></i></span>
+                  <span>متابعة يومية منتظمة (Check-in يومي) لمدة شهر كامل</span>
+                </li>
+                <li>
+                  <span class="icon-wrap"><i data-lucide="check"></i></span>
+                  <span>أولوية قصوى في الرد والتوجيه</span>
+                </li>
+              </ul>
+            </div>
+            <button
+              type="button"
+              class="btn btn-outline-gold pkg-cta"
+              id="select-pkg-3"
+              data-select-package="إعادة الهيكلة السلوكية VIP"
+            >
+              اختر باقة VIP
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="container"><div class="hairline-divider"></div></div>
+
+    <!-- 6. High-Converting Booking Form (Directly below Pricing for high intent conversion) -->
+    <section class="section" id="booking">
+      <div class="container booking-wrap">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">طلب فتح ملف سري</span>
+          <h2 class="section-title">افتح ملفك الآن</h2>
+          <p class="section-desc">
+            سجّل بياناتك الأولية في أقل من دقيقة، وهنتواصل معاك عبر واتساب لبدء بروتوكول فتح الفايل بسرية تامة.
+          </p>
+        </div>
+
+        <div class="glass-card booking-card reveal">
+          <form id="booking-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="7410bc99-86c1-44f1-8f97-dda2bba8319c" />
+            <input type="hidden" name="subject" value="طلب حجز جديد — العيادة الرقمية خطوة" />
+            <input type="hidden" name="from_name" value="العيادة الرقمية | خُطْوَة" />
+            <input type="hidden" name="currency_mode" id="currency-mode-input" value="داخل مصر (ج.م)" />
+            <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off" />
+
+            <div class="form-grid">
+              <div class="form-grid-2">
+                <div class="field-group">
+                  <label class="field-label" for="client-name">الاسم</label>
+                  <input
+                    type="text"
+                    id="client-name"
+                    name="الاسم"
+                    class="form-control"
+                    placeholder="الاسم الأول أو الثنائي"
+                    autocomplete="name"
+                    required
+                  />
+                  <span class="field-error" id="error-name">يرجى كتابة الاسم</span>
+                </div>
+
+                <div class="field-group">
+                  <label class="field-label" for="client-age">السن</label>
+                  <input
+                    type="number"
+                    id="client-age"
+                    name="السن"
+                    class="form-control"
+                    placeholder="مثال: 26"
+                    inputmode="numeric"
+                    min="14"
+                    max="90"
+                    required
+                  />
+                  <span class="field-error" id="error-age">يرجى إدخال سن صحيح</span>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="client-whatsapp">رقم الواتساب (مع كود الدولة)</label>
+                <input
+                  type="tel"
+                  id="client-whatsapp"
+                  name="رقم_الواتساب"
+                  class="form-control"
+                  placeholder="+20 1012345678"
+                  inputmode="tel"
+                  autocomplete="tel"
+                  required
+                />
+                <span class="field-helper">
+                  <span class="icon-wrap"><i data-lucide="lock"></i></span>
+                  <span>اكتب رقم واتساب حقيقي عشان نقدر نتواصل معاك بسرية تامة</span>
+                </span>
+                <span class="field-error" id="error-whatsapp">يرجى إدخال رقم واتساب صحيح مع كود الدولة (9 أرقام على الأقل بدون تكرار وهمي)</span>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="client-country">مكان الإقامة</label>
+                <select id="client-country" name="مكان_الإقامة" class="form-control" required>
+                  <option value="مصر">مصر</option>
+                  <option value="السعودية">السعودية</option>
+                  <option value="الإمارات">الإمارات</option>
+                  <option value="الكويت">الكويت</option>
+                  <option value="عمان">عمان</option>
+                  <option value="قطر">قطر</option>
+                  <option value="أوروبا / دولي">أوروبا / دولي</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="package-select">
+                  <span>الباقة المختارة</span>
+                  <span class="pkg-selected-pill" id="pkg-selected-pill">تم التحديد</span>
+                </label>
+                <select id="package-select" name="الباقة_المختارة" class="form-control" required>
+                  <option value="تقييم مبدئي (رشّحلي الأنسب)">تقييم مبدئي (رشّحلي الأنسب)</option>
+                  <option value="جلسة التقييم السريع والحاسم">جلسة التقييم السريع والحاسم</option>
+                  <option value="بروتوكول خُطْوَة الشامل">بروتوكول خُطْوَة الشامل</option>
+                  <option value="إعادة الهيكلة السلوكية VIP">إعادة الهيكلة السلوكية VIP</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="client-summary">
+                  <span>ملخص سريع للموقف في سطرين</span>
+                  <span class="field-optional">(اختياري)</span>
+                </label>
+                <textarea
+                  id="client-summary"
+                  name="ملخص_الموقف"
+                  class="form-control"
+                  rows="3"
+                  placeholder="اكتب إشارة سريعة لطبيعة الموقف لو حابب، والتفاصيل الكاملة بتكون عبر واتساب..."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-gold submit-btn" id="submit-booking-btn">
+                <span class="spinner" aria-hidden="true"></span>
+                <span id="submit-btn-text">إرسال طلب فتح الفايل</span>
+              </button>
+            </div>
+
+            <div class="form-alert" id="form-network-error" role="alert">
+              تعذّر إرسال النموذج بسبب ضعف الاتصال. تقدر تفتح ملفك فوراً بالتواصل المباشر عبر واتساب على الرقم
+              <bdi dir="ltr">+96877221836</bdi>.
+            </div>
+
+            <p class="privacy-micro">
+              <span class="icon-wrap"><i data-lucide="shield"></i></span>
+              <span>جميع البيانات مشفّرة وتُراجع شخصياً بواسطة خالد الشاذلي فقط.</span>
+            </p>
+          </form>
+
+          <!-- Luxury Success Confirmation State -->
+          <div class="confirmation-card" id="confirmation-state" aria-live="polite">
+            <div class="confirm-emblem">
+              <span class="icon-wrap"><i data-lucide="check-circle-2"></i></span>
+            </div>
+            <h3 class="confirm-title">
+              تم استلام طلبك بنجاح.. هنتواصل معاك على واتساب في أقرب وقت
+            </h3>
+            <p class="confirm-sub">
+              لو بتتصفح من داخل تيك توك أو إنستغرام، تقدر تبدأ المحادثة مباشرة أو تنسخ رقم واتساب العيادة بضغطة واحدة لتسريع فتح ملفك:
+            </p>
+            <div class="confirm-actions">
+              <a
+                href="https://wa.me/96877221836"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-gold"
+                id="confirm-wa-link"
+              >
+                <span class="icon-wrap"><i data-lucide="message-circle"></i></span>
+                <span>تواصل مباشر عبر واتساب</span>
+              </a>
+              <button type="button" class="btn btn-ghost" id="copy-wa-btn" data-phone="+96877221836">
+                <span class="icon-wrap"><i data-lucide="copy"></i></span>
+                <span>نسخ رقم الواتساب (<bdi dir="ltr">+96877221836</bdi>)</span>
+              </button>
+            </div>
+            <p class="copy-feedback" id="copy-feedback" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <!-- Compact Clinical Transparency Note -->
+        <div class="transparency-note reveal" id="clinical-transparency">
+          <span class="icon-wrap" aria-hidden="true"><i data-lucide="scale"></i></span>
+          <p class="transparency-text">
+            <strong>شفافية مهنية:</strong> شغلنا في العيادة يركز على التحليل السلوكي وديناميكيات العلاقات (<bdi dir="ltr">+100</bdi> حالة) — وفي أي حالة تستدعي تقييماً طبياً أو علاجاً دوائياً، نوجّه بكل أمانة لطبيب نفسي مختص.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div class="container"><div class="hairline-divider"></div></div>
+
+    <!-- 7. Interactive FAQ Accordion -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">الأسئلة الشائعة</span>
+          <h2 class="section-title">إجابات صريحة قبل فتح ملفك</h2>
+        </div>
+
+        <div class="faq-list reveal" id="faq-accordion">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true" id="faq-btn-1" aria-controls="faq-panel-1">
+              <span>ليه مفيش مكالمات لايف أو زوم؟</span>
+              <span class="faq-chevron" aria-hidden="true"><i data-lucide="chevron-down"></i></span>
+            </button>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+              <div class="faq-panel-inner">
+                <p class="faq-answer">
+                  المكالمة المباشرة بتحطك تحت ضغط الوقت وإحراج الكاميرا، فبتنسى تفاصيل حاسمة وبنضطر نرتجل حلول سريعة في 45 دقيقة. نظام الملفات بيديك مساحتك تحكي بهدوء وبدون مقاطعة، وبيديني وقت أسمع كل كلمة وأقرأ السكرينات بتركيز وأربط الأنماط ببعضها. والأهم إن التحليل بيفضل معاك في "ماستر ريكورد" مسجّل ترجعله كل ما تحس بتردد أو تشتّت.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" id="faq-btn-2" aria-controls="faq-panel-2">
+              <span>هل ينفع الاستشارة تكون كتابة بالكامل بدون فويس؟</span>
+              <span class="faq-chevron" aria-hidden="true"><i data-lucide="chevron-down"></i></span>
+            </button>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2">
+              <div class="faq-panel-inner">
+                <p class="faq-answer">
+                  أيوة، متاح 100%. تقدر تبعت كل تفاصيلك بالكتابة والسكرينات لو مش مرتاح لتسجيل الصوت، أو تجمع بين الرسايل المكتوبة والريكوردات بالطريقة اللي تديك أمان وراحة أكتر.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" id="faq-btn-3" aria-controls="faq-panel-3">
+              <span>هل بياناتي في سرية تامة؟ وهل فيه تيم بيقرأ التفاصيل؟</span>
+              <span class="faq-chevron" aria-hidden="true"><i data-lucide="chevron-down"></i></span>
+            </button>
+            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3">
+              <div class="faq-panel-inner">
+                <p class="faq-answer">
+                  بياناتك وتفاصيلك في سرية تامة 100%. مفيش أي تيم أو وسطاء بيقرأوا رسايلك أو يسمعوا تسجيلاتك؛ خالد الشاذلي بيراجع ويحلل ويرد على كل ملف بنفسه بشكل فردي ومباشر.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" id="faq-btn-4" aria-controls="faq-panel-4">
+              <span>ما هي طرق الدفع المتاحة؟</span>
+              <span class="faq-chevron" aria-hidden="true"><i data-lucide="chevron-down"></i></span>
+            </button>
+            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4">
+              <div class="faq-panel-inner">
+                <p class="faq-answer">
+                  داخل مصر: فودافون كاش أو إنستاباي (InstaPay). خارج مصر (دول الخليج وأوروبا): تحويل بنكي، برق، ويسترن يونيون، أو فيزا دايركت. بنبعتلك بيانات التحويل الأنسب لبلدك مباشرة على واتساب فور استلام طلبك.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" id="faq-btn-5" aria-controls="faq-panel-5">
+              <span>هل أقدر أبدأ بباقة التقييم وبعدين أرقّي للشامل؟</span>
+              <span class="faq-chevron" aria-hidden="true"><i data-lucide="chevron-down"></i></span>
+            </button>
+            <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5">
+              <div class="faq-panel-inner">
+                <p class="faq-answer">
+                  أيوة، تقدر تبدأ بجلسة التقييم السريع والحاسم، وخلال 7 أيام من استلام التحليل تقدر ترقّي لبروتوكول خُطْوَة الشامل بدفع فرق السعر فقط، ونبني ملف الـ PDF والمتابعة الشهرية مباشرة على نفس ملفك.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. Minimal Luxury Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-copy">
+        © 2026 العيادة الرقمية | خُطْوَة — جميع الحقوق محفوظة • سرية تامة <bdi dir="ltr">100%</bdi>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick-Contact Button (Bottom-Left RTL Friendly) -->
+  <a
+    href="https://wa.me/96877221836"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-wa"
+    id="floating-wa-btn"
+    aria-label="تواصل سريع عبر واتساب العيادة"
+  >
+    <span class="wa-icon"><i data-lucide="message-circle"></i></span>
+    <span>واتساب العيادة</span>
+  </a>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ----------------------------------------------------------------------
+         1. Resilient Lucide Icons Hydration (CDN + Instant Vector Fallback)
+         ---------------------------------------------------------------------- */
+      var FALLBACK_ICONS = {
+        'arrow-down-left': '<path d="M17 7 7 17"/><path d="M17 17H7V7"/>',
+        'file-check-2': '<path d="M4 22h14a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v4"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="m3 15 2 2 4-4"/>',
+        'clock-3': '<circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16.5 12"/>',
+        'globe': '<circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/>',
+        'shield-check': '<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/>',
+        'scan-search': '<path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/><path d="m16 16-1.9-1.9"/>',
+        'headphones': '<path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/>',
+        'check': '<path d="M20 6 9 17l-5-5"/>',
+        'arrow-up-right': '<path d="M7 7h10v10"/><path d="M7 17 17 7"/>',
+        'award': '<path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/>',
+        'scale': '<path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/>',
+        'chevron-down': '<path d="m6 9 6 6 6-6"/>',
+        'lock': '<rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>',
+        'shield': '<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/>',
+        'check-circle-2': '<circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/>',
+        'message-circle': '<path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>',
+        'copy': '<rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>'
+      };
+
+      function renderFallbackIcons() {
+        var nodes = document.querySelectorAll('i[data-lucide]');
+        nodes.forEach(function (node) {
+          var name = node.getAttribute('data-lucide');
+          if (!FALLBACK_ICONS[name]) return;
+          var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+          svg.setAttribute('viewBox', '0 0 24 24');
+          svg.setAttribute('fill', 'none');
+          svg.setAttribute('stroke', 'currentColor');
+          svg.setAttribute('stroke-width', '1.75');
+          svg.setAttribute('stroke-linecap', 'round');
+          svg.setAttribute('stroke-linejoin', 'round');
+          svg.setAttribute('aria-hidden', 'true');
+          svg.innerHTML = FALLBACK_ICONS[name];
+          node.replaceWith(svg);
+        });
+      }
+
+      // Render crisp inline vector paths immediately for zero layout shift,
+      // and upgrade via Lucide CDN if loaded.
+      renderFallbackIcons();
+      window.addEventListener('load', function () {
+        if (window.lucide && typeof window.lucide.createIcons === 'function') {
+          window.lucide.createIcons();
+        }
+      });
+
+      /* ----------------------------------------------------------------------
+         2. Sticky Header Scroll State & 60fps IntersectionObserver
+         ---------------------------------------------------------------------- */
+      var header = document.getElementById('site-header');
+      function onScroll() {
+        if (!header) return;
+        if (window.scrollY > 18) {
+          header.classList.add('is-scrolled');
+        } else {
+          header.classList.remove('is-scrolled');
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      var revealItems = document.querySelectorAll('.reveal:not(.is-visible)');
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(
+          function (entries, obs) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: '0px 0px -36px 0px' }
+        );
+        revealItems.forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        revealItems.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      }
+
+      /* ----------------------------------------------------------------------
+         3. Interactive Currency Toggle (EGP <-> USD)
+         ---------------------------------------------------------------------- */
+      var toggleBtns = document.querySelectorAll('.currency-btn');
+      var priceEls = document.querySelectorAll('.pkg-price[data-egp]');
+      var priceBoxes = document.querySelectorAll('[data-price-box]');
+      var paymentBanner = document.getElementById('payment-methods-banner');
+      var currencyModeInput = document.getElementById('currency-mode-input');
+      var activeCurrency = 'egp';
+
+      var PAYMENT_COPY = {
+        egp: '<strong>طرق الدفع داخل مصر:</strong> <span>إنستاباي (InstaPay) • فودافون كاش</span>',
+        usd: '<strong>طرق الدفع خارج مصر (الخليج وأوروبا):</strong> <span>تحويل بنكي • برق • ويسترن يونيون • فيزا دايركت</span>'
+      };
+
+      function setCurrency(mode) {
+        if (mode === activeCurrency) return;
+        activeCurrency = mode;
+
+        toggleBtns.forEach(function (btn) {
+          var isMatch = btn.getAttribute('data-currency') === mode;
+          btn.classList.toggle('is-active', isMatch);
+          btn.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+        });
+
+        if (currencyModeInput) {
+          currencyModeInput.value = mode === 'usd' ? 'خارج مصر / دولي (USD)' : 'داخل مصر (ج.م)';
+        }
+
+        priceBoxes.forEach(function (box) { box.classList.add('is-fading'); });
+        if (paymentBanner) paymentBanner.classList.add('is-fading');
+
+        window.setTimeout(function () {
+          priceEls.forEach(function (el) {
+            var val = el.getAttribute('data-' + mode);
+            if (mode === 'usd') {
+              el.innerHTML = '<bdi dir="ltr">' + val + '</bdi>';
+            } else {
+              el.textContent = val;
+            }
+          });
+
+          if (paymentBanner) {
+            paymentBanner.innerHTML = PAYMENT_COPY[mode];
+          }
+
+          priceBoxes.forEach(function (box) { box.classList.remove('is-fading'); });
+          if (paymentBanner) paymentBanner.classList.remove('is-fading');
+        }, 170);
+      }
+
+      toggleBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setCurrency(btn.getAttribute('data-currency'));
+        });
+      });
+
+      /* ----------------------------------------------------------------------
+         4. Package Selection -> Smooth Scroll & Auto-Highlight in Booking Form
+         ---------------------------------------------------------------------- */
+      var packageButtons = document.querySelectorAll('[data-select-package]');
+      var packageSelect = document.getElementById('package-select');
+      var pkgPill = document.getElementById('pkg-selected-pill');
+      var bookingSection = document.getElementById('booking');
+      var highlightTimer = null;
+
+      packageButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var targetPkg = btn.getAttribute('data-select-package');
+          if (packageSelect && targetPkg) {
+            packageSelect.value = targetPkg;
+            packageSelect.classList.add('is-highlighted');
+            if (pkgPill) pkgPill.classList.add('is-visible');
+
+            if (highlightTimer) window.clearTimeout(highlightTimer);
+            highlightTimer = window.setTimeout(function () {
+              packageSelect.classList.remove('is-highlighted');
+            }, 2200);
+          }
+
+          if (bookingSection) {
+            bookingSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      });
+
+      /* ----------------------------------------------------------------------
+         5. Smooth Accessible FAQ Accordion
+         ---------------------------------------------------------------------- */
+      var faqItems = document.querySelectorAll('.faq-item');
+      faqItems.forEach(function (item) {
+        var trigger = item.querySelector('.faq-trigger');
+        if (!trigger) return;
+        trigger.addEventListener('click', function () {
+          var isOpen = item.classList.contains('is-open');
+          faqItems.forEach(function (other) {
+            other.classList.remove('is-open');
+            var otherBtn = other.querySelector('.faq-trigger');
+            if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
+          });
+          if (!isOpen) {
+            item.classList.add('is-open');
+            trigger.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+
+      /* ----------------------------------------------------------------------
+         6. Booking Form Validation + Web3Forms Live Submission + Copy Fallback
+         ---------------------------------------------------------------------- */
+      var form = document.getElementById('booking-form');
+      var nameInput = document.getElementById('client-name');
+      var ageInput = document.getElementById('client-age');
+      var waInput = document.getElementById('client-whatsapp');
+      var submitBtn = document.getElementById('submit-booking-btn');
+      var submitBtnText = document.getElementById('submit-btn-text');
+      var networkError = document.getElementById('form-network-error');
+      var confirmationState = document.getElementById('confirmation-state');
+
+      // Normalize Eastern Arabic / Persian numerals (٠١٢٣٤٥٦٧٨٩) to Western digits
+      function normalizeDigits(str) {
+        return String(str || '')
+          .replace(/[٠-٩]/g, function (d) { return d.charCodeAt(0) - 1632; })
+          .replace(/[۰-۹]/g, function (d) { return d.charCodeAt(0) - 1776; });
+      }
+
+      function isValidWhatsApp(rawValue) {
+        var normalized = normalizeDigits(rawValue).trim();
+        var digitsOnly = normalized.replace(/\D/g, '');
+
+        // At least 9 digits, max 16 digits
+        if (digitsOnly.length < 9 || digitsOnly.length > 16) {
+          return false;
+        }
+
+        // Reject repeated single digit (e.g. 1111111111, 0000000000) or 7+ identical consecutive digits
+        if (/^(\d)\1+$/.test(digitsOnly) || /(\d)\1{6,}/.test(digitsOnly)) {
+          return false;
+        }
+
+        // Reject low-entropy dummy inputs with fewer than 3 distinct digits (e.g. 1212121212)
+        var uniqueDigits = new Set(digitsOnly.split(''));
+        if (uniqueDigits.size < 3) {
+          return false;
+        }
+
+        // Reject obvious ascending/descending dummy sequences
+        var dummySequences = ['123456789', '1234567890', '0123456789', '987654321', '9876543210'];
+        for (var i = 0; i < dummySequences.length; i++) {
+          if (digitsOnly === dummySequences[i]) return false;
+        }
+
+        return true;
+      }
+
+      function setFieldError(inputEl, errorId, hasError) {
+        var errEl = document.getElementById(errorId);
+        if (inputEl) inputEl.classList.toggle('is-invalid', hasError);
+        if (errEl) errEl.classList.toggle('is-visible', hasError);
+      }
+
+      [
+        { el: nameInput, err: 'error-name' },
+        { el: ageInput, err: 'error-age' },
+        { el: waInput, err: 'error-whatsapp' }
+      ].forEach(function (item) {
+        if (!item.el) return;
+        item.el.addEventListener('input', function () {
+          setFieldError(item.el, item.err, false);
+        });
+      });
+
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          if (networkError) networkError.classList.remove('is-visible');
+
+          var nameVal = (nameInput.value || '').trim();
+          var ageVal = parseInt(normalizeDigits(ageInput.value), 10);
+          var waVal = (waInput.value || '').trim();
+
+          var nameInvalid = nameVal.length < 2;
+          var ageInvalid = isNaN(ageVal) || ageVal < 14 || ageVal > 90;
+          var waInvalid = !isValidWhatsApp(waVal);
+
+          setFieldError(nameInput, 'error-name', nameInvalid);
+          setFieldError(ageInput, 'error-age', ageInvalid);
+          setFieldError(waInput, 'error-whatsapp', waInvalid);
+
+          if (nameInvalid) { nameInput.focus(); return; }
+          if (ageInvalid) { ageInput.focus(); return; }
+          if (waInvalid) { waInput.focus(); return; }
+
+          // Normalize fields before sending
+          ageInput.value = String(ageVal);
+          waInput.value = normalizeDigits(waVal);
+
+          submitBtn.disabled = true;
+          submitBtn.classList.add('is-loading');
+          submitBtnText.textContent = 'جاري إرسال طلبك بسرية...';
+
+          var formData = new FormData(form);
+
+          fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            headers: { 'Accept': 'application/json' },
+            body: formData
+          })
+            .then(function (response) {
+              return response.json().then(function (data) {
+                return { ok: response.ok, data: data };
+              });
+            })
+            .then(function (result) {
+              if (result.ok && result.data && result.data.success) {
+                form.style.display = 'none';
+                if (confirmationState) {
+                  confirmationState.classList.add('is-visible');
+                  confirmationState.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+              } else {
+                throw new Error('Submission rejected');
+              }
+            })
+            .catch(function () {
+              if (networkError) networkError.classList.add('is-visible');
+            })
+            .finally(function () {
+              submitBtn.disabled = false;
+              submitBtn.classList.remove('is-loading');
+              submitBtnText.textContent = 'إرسال طلب فتح الفايل';
+            });
+        });
+      }
+
+      /* ----------------------------------------------------------------------
+         7. One-Tap Copy WhatsApp Number (In-App Browser WebView Safe Fallback)
+         ---------------------------------------------------------------------- */
+      var copyBtn = document.getElementById('copy-wa-btn');
+      var copyFeedback = document.getElementById('copy-feedback');
+
+      function fallbackCopyText(text) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        ta.setSelectionRange(0, text.length);
+        var ok = false;
+        try {
+          ok = document.execCommand('copy');
+        } catch (err) {
+          ok = false;
+        }
+        document.body.removeChild(ta);
+        return ok;
+      }
+
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          var phone = copyBtn.getAttribute('data-phone') || '+96877221836';
+          function showCopied() {
+            if (copyFeedback) {
+              copyFeedback.textContent = 'تم نسخ رقم الواتساب بنجاح: ' + phone;
+            }
+          }
+
+          if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+            navigator.clipboard.writeText(phone).then(showCopied).catch(function () {
+              if (fallbackCopyText(phone)) showCopied();
+            });
+          } else if (fallbackCopyText(phone)) {
+            showCopied();
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
