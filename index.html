@@ -1612,9 +1612,9 @@
               <span class="step-number">02</span>
               <span class="step-line" aria-hidden="true"></span>
             </div>
-            <h3 class="step-title">بروتوكول فتح الفايل</h3>
+            <h3 class="step-title">تأكيد التحويل وفتح الفايل</h3>
             <p class="step-copy">
-              بنتواصل على واتساب العيادة وببعتلك 3 أسئلة موجهة تنظم بيهم تفاصيلك (ريكوردات حتى 15 دقيقة أو كتابة).
+              بنتواصل على واتساب العيادة لتأكيد الباقة وإتمام التحويل، وفوراً بعدها بنفتح الفايل وببعتلك 3 أسئلة موجهة تنظم بيهم تفاصيلك (ريكوردات أو كتابة).
             </p>
           </div>
 
@@ -1625,7 +1625,7 @@
             </div>
             <h3 class="step-title">الماستر ريكورد والخطة</h3>
             <p class="step-copy">
-              خلال 48 إلى 72 ساعة بيوصلك التحليل الكامل والقرار العملي خطوة بخطوة.
+              خلال 48 إلى 72 ساعة من استلام تفاصيلك، بيوصلك التحليل الكامل والقرار العملي خطوة بخطوة.
             </p>
           </div>
         </div>
@@ -1634,7 +1634,7 @@
 
     <div class="container"><div class="hairline-divider"></div></div>
 
-    <!-- 5. Interactive Pricing Section with Smooth Currency Toggle -->
+    <!-- 5. Automatic Region Pricing Section (Option A — No Exposed Toggle) -->
     <section class="section" id="packages">
       <div class="container">
         <div class="section-header reveal">
@@ -1643,32 +1643,9 @@
         </div>
 
         <div class="currency-switcher-wrap reveal">
-          <div class="currency-toggle" role="tablist" aria-label="اختيار العملة حسب مكان الإقامة">
-            <button
-              type="button"
-              role="tab"
-              id="toggle-egp"
-              class="currency-btn is-active"
-              aria-selected="true"
-              data-currency="egp"
-            >
-              داخل مصر (ج.م)
-            </button>
-            <button
-              type="button"
-              role="tab"
-              id="toggle-usd"
-              class="currency-btn"
-              aria-selected="false"
-              data-currency="usd"
-            >
-              خارج مصر / دولي (USD)
-            </button>
-          </div>
-
           <div class="payment-methods-note" id="payment-methods-banner">
-            <strong>طرق الدفع داخل مصر:</strong>
-            <span>إنستاباي (InstaPay) • فودافون كاش</span>
+            <strong>الأسعار الدولية (USD):</strong>
+            <span>تحويل بنكي • برق • فيزا دايركت • ويسترن يونيون</span>
           </div>
         </div>
 
@@ -1679,7 +1656,7 @@
               <span class="pkg-tier-label">الباقة الأولى</span>
               <h3 class="pkg-name">جلسة التقييم السريع والحاسم</h3>
               <div class="pkg-price-box" data-price-box>
-                <span class="pkg-price" data-egp="600 ج.م" data-usd="$40">600 ج.م</span>
+                <span class="pkg-price" data-egp="600 ج.م" data-usd="$40"><bdi dir="ltr">$40</bdi></span>
               </div>
               <ul class="pkg-features">
                 <li>
@@ -1717,7 +1694,7 @@
               <span class="pkg-tier-label">الباقة المتكاملة</span>
               <h3 class="pkg-name">بروتوكول خُطْوَة الشامل</h3>
               <div class="pkg-price-box" data-price-box>
-                <span class="pkg-price" data-egp="2,000 ج.م" data-usd="$100">2,000 ج.م</span>
+                <span class="pkg-price" data-egp="2,000 ج.م" data-usd="$100"><bdi dir="ltr">$100</bdi></span>
               </div>
               <ul class="pkg-features">
                 <li>
@@ -1754,7 +1731,7 @@
               <span class="pkg-tier-label">الرعاية المكثفة</span>
               <h3 class="pkg-name">إعادة الهيكلة السلوكية VIP</h3>
               <div class="pkg-price-box" data-price-box>
-                <span class="pkg-price" data-egp="6,000 ج.م" data-usd="$250">6,000 ج.م</span>
+                <span class="pkg-price" data-egp="6,000 ج.م" data-usd="$250"><bdi dir="ltr">$250</bdi></span>
               </div>
               <ul class="pkg-features">
                 <li>
@@ -1806,7 +1783,7 @@
             <input type="hidden" name="access_key" value="7410bc99-86c1-44f1-8f97-dda2bba8319c" />
             <input type="hidden" name="subject" value="طلب حجز جديد — العيادة الرقمية خطوة" />
             <input type="hidden" name="from_name" value="العيادة الرقمية | خُطْوَة" />
-            <input type="hidden" name="currency_mode" id="currency-mode-input" value="داخل مصر (ج.م)" />
+            <input type="hidden" name="currency_mode" id="currency-mode-input" value="خارج مصر / دولي (USD)" />
             <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off" />
 
             <div class="form-grid">
@@ -1864,6 +1841,7 @@
               <div class="field-group">
                 <label class="field-label" for="client-country">مكان الإقامة</label>
                 <select id="client-country" name="مكان_الإقامة" class="form-control" required>
+                  <option value="" disabled selected>اختر بلد الإقامة</option>
                   <option value="مصر">مصر</option>
                   <option value="السعودية">السعودية</option>
                   <option value="الإمارات">الإمارات</option>
@@ -1872,6 +1850,11 @@
                   <option value="قطر">قطر</option>
                   <option value="أوروبا / دولي">أوروبا / دولي</option>
                 </select>
+                <span class="field-helper" id="country-pricing-note" style="display: none;">
+                  <span class="icon-wrap"><i data-lucide="shield-check"></i></span>
+                  <span id="country-pricing-note-text"></span>
+                </span>
+                <span class="field-error" id="error-country">يرجى اختيار مكان الإقامة</span>
               </div>
 
               <div class="field-group">
@@ -1949,11 +1932,18 @@
           </div>
         </div>
 
-        <!-- Compact Clinical Transparency Note -->
+        <!-- Compact Clinical Transparency & Booking Policy Notes -->
         <div class="transparency-note reveal" id="clinical-transparency">
           <span class="icon-wrap" aria-hidden="true"><i data-lucide="scale"></i></span>
           <p class="transparency-text">
             <strong>شفافية مهنية:</strong> شغلنا في العيادة يركز على التحليل السلوكي وديناميكيات العلاقات (<bdi dir="ltr">+100</bdi> حالة) — وفي أي حالة تستدعي تقييماً طبياً أو علاجاً دوائياً، نوجّه بكل أمانة لطبيب نفسي مختص.
+          </p>
+        </div>
+
+        <div class="transparency-note reveal" id="booking-policy-note">
+          <span class="icon-wrap" aria-hidden="true"><i data-lucide="file-check-2"></i></span>
+          <p class="transparency-text">
+            <strong>سياسة فتح الفايل والاسترداد:</strong> بعد تأكيد التحويل، يكون الفايل صالحاً لمدة <strong>14 يوماً</strong> لإرسال تفاصيلك، وبعدها يُغلق مؤقتاً حفاظاً على تنظيم المواعيد. المبلغ غير قابل للاسترداد بمجرد فتح الفايل وبدء التحليل أو تسليم الماستر ريكورد.
           </p>
         </div>
       </div>
@@ -2035,6 +2025,20 @@
               <div class="faq-panel-inner">
                 <p class="faq-answer">
                   أيوة، تقدر تبدأ بجلسة التقييم السريع والحاسم، وخلال 7 أيام من استلام التحليل تقدر ترقّي لبروتوكول خُطْوَة الشامل بدفع فرق السعر فقط، ونبني ملف الـ PDF والمتابعة الشهرية مباشرة على نفس ملفك.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" id="faq-btn-6" aria-controls="faq-panel-6">
+              <span>ما هي سياسة صلاحية الفايل والاسترداد؟</span>
+              <span class="faq-chevron" aria-hidden="true"><i data-lucide="chevron-down"></i></span>
+            </button>
+            <div class="faq-panel" id="faq-panel-6" role="region" aria-labelledby="faq-btn-6">
+              <div class="faq-panel-inner">
+                <p class="faq-answer">
+                  بعد تأكيد التحويل بيكون عندك 14 يوم كاملين تبعت فيهم تفاصيلك براحتك؛ لو عدت المدة بدون إرسال التفاصيل الفايل بيتقفل مؤقتاً عشان نظام المواعيد. والمبلغ غير قابل للاسترداد بمجرد فتح الفايل وبدء التحليل أو تسليم الماستر ريكورد.
                 </p>
               </div>
             </div>
@@ -2158,61 +2162,112 @@
       }
 
       /* ----------------------------------------------------------------------
-         3. Interactive Currency Toggle (EGP <-> USD)
+         3. Automatic Region Pricing (Option A — No Exposed Toggle)
+            Supports URL overrides (?r=eg | ?r=intl) + Africa/Cairo detection
          ---------------------------------------------------------------------- */
-      var toggleBtns = document.querySelectorAll('.currency-btn');
       var priceEls = document.querySelectorAll('.pkg-price[data-egp]');
       var priceBoxes = document.querySelectorAll('[data-price-box]');
       var paymentBanner = document.getElementById('payment-methods-banner');
       var currencyModeInput = document.getElementById('currency-mode-input');
-      var activeCurrency = 'egp';
+      var countrySelect = document.getElementById('client-country');
+      var countryNote = document.getElementById('country-pricing-note');
+      var countryNoteText = document.getElementById('country-pricing-note-text');
+      var waInputEl = document.getElementById('client-whatsapp');
+      var activeCurrency = 'usd';
 
       var PAYMENT_COPY = {
         egp: '<strong>طرق الدفع داخل مصر:</strong> <span>إنستاباي (InstaPay) • فودافون كاش</span>',
-        usd: '<strong>طرق الدفع خارج مصر (الخليج وأوروبا):</strong> <span>تحويل بنكي • برق • ويسترن يونيون • فيزا دايركت</span>'
+        usd: '<strong>الأسعار الدولية (USD):</strong> <span>تحويل بنكي • برق • فيزا دايركت • ويسترن يونيون</span>'
       };
 
-      function setCurrency(mode) {
-        if (mode === activeCurrency) return;
-        activeCurrency = mode;
+      function detectInitialCurrency() {
+        try {
+          var params = new URLSearchParams(window.location.search);
+          var r = (params.get('r') || '').toLowerCase();
+          if (r === 'eg' || r === 'egp') return 'egp';
+          if (r === 'intl' || r === 'usd') return 'usd';
+        } catch (err) {}
 
-        toggleBtns.forEach(function (btn) {
-          var isMatch = btn.getAttribute('data-currency') === mode;
-          btn.classList.toggle('is-active', isMatch);
-          btn.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+        try {
+          var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+          if (tz === 'Africa/Cairo' || tz === 'Egypt') return 'egp';
+        } catch (err) {}
+
+        return 'usd';
+      }
+
+      function renderPricing(mode) {
+        priceEls.forEach(function (el) {
+          var val = el.getAttribute('data-' + mode);
+          if (mode === 'usd') {
+            el.innerHTML = '<bdi dir="ltr">' + val + '</bdi>';
+          } else {
+            el.textContent = val;
+          }
         });
-
+        if (paymentBanner) {
+          paymentBanner.innerHTML = PAYMENT_COPY[mode];
+        }
         if (currencyModeInput) {
           currencyModeInput.value = mode === 'usd' ? 'خارج مصر / دولي (USD)' : 'داخل مصر (ج.م)';
         }
+        if (waInputEl) {
+          waInputEl.placeholder = mode === 'egp' ? '+20 1012345678' : '+966 501234567';
+        }
+      }
 
+      function setCurrency(mode, immediate) {
+        activeCurrency = mode;
+        if (immediate) {
+          renderPricing(mode);
+          return;
+        }
         priceBoxes.forEach(function (box) { box.classList.add('is-fading'); });
         if (paymentBanner) paymentBanner.classList.add('is-fading');
 
         window.setTimeout(function () {
-          priceEls.forEach(function (el) {
-            var val = el.getAttribute('data-' + mode);
-            if (mode === 'usd') {
-              el.innerHTML = '<bdi dir="ltr">' + val + '</bdi>';
-            } else {
-              el.textContent = val;
-            }
-          });
-
-          if (paymentBanner) {
-            paymentBanner.innerHTML = PAYMENT_COPY[mode];
-          }
-
+          renderPricing(mode);
           priceBoxes.forEach(function (box) { box.classList.remove('is-fading'); });
           if (paymentBanner) paymentBanner.classList.remove('is-fading');
         }, 170);
       }
 
-      toggleBtns.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          setCurrency(btn.getAttribute('data-currency'));
+      var initialMode = detectInitialCurrency();
+      setCurrency(initialMode, true);
+
+      if (countrySelect) {
+        if (initialMode === 'egp') {
+          countrySelect.value = 'مصر';
+        }
+
+        countrySelect.addEventListener('change', function () {
+          var chosen = countrySelect.value;
+          setFieldError(countrySelect, 'error-country', false);
+
+          if (!chosen) return;
+
+          if (chosen !== 'مصر') {
+            if (countryNote) countryNote.style.display = 'none';
+            if (activeCurrency !== 'usd') {
+              setCurrency('usd', false);
+            } else if (currencyModeInput) {
+              currencyModeInput.value = 'خارج مصر / دولي (USD)';
+            }
+          } else {
+            if (activeCurrency === 'egp') {
+              if (countryNote) countryNote.style.display = 'none';
+              if (currencyModeInput) currencyModeInput.value = 'داخل مصر (ج.م)';
+            } else {
+              // Keep USD cards intact to prevent cross-region leakage; confirm EGP on WhatsApp for Egypt VPN users
+              if (currencyModeInput) currencyModeInput.value = 'داخل مصر (ج.م) — يُؤكد عبر واتساب';
+              if (countryNote && countryNoteText) {
+                countryNoteText.textContent = 'المقيمون داخل مصر تُطبّق لهم الأسعار المحلية (فودافون كاش / إنستاباي) عند التأكيد عبر واتساب.';
+                countryNote.style.display = 'flex';
+              }
+            }
+          }
         });
-      });
+      }
 
       /* ----------------------------------------------------------------------
          4. Package Selection -> Smooth Scroll & Auto-Highlight in Booking Form
@@ -2275,6 +2330,7 @@
       var submitBtnText = document.getElementById('submit-btn-text');
       var networkError = document.getElementById('form-network-error');
       var confirmationState = document.getElementById('confirmation-state');
+      var confirmWaLink = document.getElementById('confirm-wa-link');
 
       // Normalize Eastern Arabic / Persian numerals (٠١٢٣٤٥٦٧٨٩) to Western digits
       function normalizeDigits(str) {
@@ -2337,18 +2393,22 @@
           var nameVal = (nameInput.value || '').trim();
           var ageVal = parseInt(normalizeDigits(ageInput.value), 10);
           var waVal = (waInput.value || '').trim();
+          var countryVal = countrySelect ? (countrySelect.value || '').trim() : '';
 
           var nameInvalid = nameVal.length < 2;
           var ageInvalid = isNaN(ageVal) || ageVal < 14 || ageVal > 90;
           var waInvalid = !isValidWhatsApp(waVal);
+          var countryInvalid = !countryVal;
 
           setFieldError(nameInput, 'error-name', nameInvalid);
           setFieldError(ageInput, 'error-age', ageInvalid);
           setFieldError(waInput, 'error-whatsapp', waInvalid);
+          setFieldError(countrySelect, 'error-country', countryInvalid);
 
           if (nameInvalid) { nameInput.focus(); return; }
           if (ageInvalid) { ageInput.focus(); return; }
           if (waInvalid) { waInput.focus(); return; }
+          if (countryInvalid) { countrySelect.focus(); return; }
 
           // Normalize fields before sending
           ageInput.value = String(ageVal);
@@ -2372,6 +2432,11 @@
             })
             .then(function (result) {
               if (result.ok && result.data && result.data.success) {
+                if (confirmWaLink) {
+                  var selectedPkg = packageSelect ? packageSelect.value : '';
+                  var prefillMsg = 'اهلا يا خالد، انا ' + nameVal + ' (' + countryVal + ') ولسه باعت طلب فتح فايل لـ: ' + selectedPkg;
+                  confirmWaLink.href = 'https://wa.me/96877221836?text=' + encodeURIComponent(prefillMsg);
+                }
                 form.style.display = 'none';
                 if (confirmationState) {
                   confirmationState.classList.add('is-visible');
